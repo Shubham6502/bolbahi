@@ -1,0 +1,16 @@
+{
+  "name": "bolbahi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "BolBahi (बोलबही) - Voice-first digital ledger for Indian small businesses",
+  "scripts": {
+    "install:all": "npm install && npm --prefix server install && npm --prefix client install",
+    "dev": "concurrently -n API,WEB -c green,cyan \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "seed": "npm --prefix server run seed",
+    "test": "npm --prefix server test",
+    "build": "npm --prefix client run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
